@@ -181,6 +181,12 @@ export const meatPoultry = [
     category: 'Meat and Poultry',
   },
   {
+    id: 'meat7',
+    name: 'מדליוני פילה בקר',
+    price: 179,
+    category: 'Meat and Poultry',
+  },
+  {
     id: 'meat2',
     name: 'סטייק פרגית במרינדה',
     price: 89,

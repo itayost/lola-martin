@@ -153,4 +153,11 @@ export const firsts = [
     category: 'Appetizers',
     image: '/images/menu/appetizers/calamari-purple.jpg',
   },
+  {
+    id: 'first14',
+    name: 'מרק בצל',
+    description: 'עם קרוטונים ופרמזן',
+    price: 45,
+    category: 'Appetizers',
+  },
 ];
